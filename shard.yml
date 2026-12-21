@@ -1,0 +1,10 @@
+name: ara3746
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Holidays & Observances Date Offset Calculator — adds days across holiday calendars from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks (ARA 3746, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3746:
+    main: src/main.cr
