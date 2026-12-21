@@ -1,0 +1,33 @@
+{
+ "n": 3746,
+ "name": "Holidays & Observances Date Offset Calculator",
+ "function": "adds days across holiday calendars from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks",
+ "palette": "#fb7185",
+ "layout": "split",
+ "port": 37460,
+ "defaults": [
+  15.0,
+  365.0,
+  365.0,
+  24.0
+ ],
+ "result": [
+  15.0,
+  1.0,
+  8760.0,
+  52.14
+ ],
+ "inputs": [
+  "Start day-of-year (fixed demo: 15 = Jan 15)",
+  "Days to add",
+  "Year length (365 or 366)",
+  "Hours per day"
+ ],
+ "outputs": [
+  "End day-of-year",
+  "Year boundaries crossed",
+  "Total hours added",
+  "Weeks added"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 108 V14\" stroke=\"#fb7185\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M34 16 L92 30 L34 48Z\" fill=\"#fb7185\"/><circle cx=\"86\" cy=\"92\" r=\"12\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"6\"/></svg>"
+}
